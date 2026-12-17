@@ -1,38 +1,21 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-<div id="badges">
-  <a href="https://www.linkedin.com/in/klemenmagajne/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-   <a href="https://twitter.com/dev_klemen">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-  <a>
-    <img src="https://img.shields.io/twitter/follow/dev_klemen?color=blue&logo=twitter&logoColor=blue&style=for-the-badge">
-    </a>
-</div>
-  <img src="https://komarev.com/ghpvc/?username=KlemenM&style=flat-square&color=blue" alt=""/>
-  <h1>
-  hey there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-</h1>
-</div>
-  <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
-</div>
+![Running Coder — I Run. I Ride. I Code.](assets/road-marathon.png)
 
----
+# Hi, I’m Klemen 👋
 
-### :man_technologist: About Me :
+I’m a marathon runner and cyclist from Slovenia. I’m learning Python by building tools I use in training.
 
+![Python](https://img.shields.io/badge/Python-152233?style=for-the-badge&logo=python&logoColor=FFD34E) ![Flet](https://img.shields.io/badge/Flet-152233?style=for-the-badge&logo=flet&logoColor=FF4976) ![SQLite](https://img.shields.io/badge/SQLite-152233?style=for-the-badge&logo=sqlite&logoColor=4FC3F7) ![Git](https://img.shields.io/badge/Git-152233?style=for-the-badge&logo=git&logoColor=F05032)
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original-wordmark.svg" title="vscode" alt="VsCode" width="40" height="40"/>&nbsp;
-  </div>
-<!---
-KlemenMDev/KlemenMDev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Currently building
+
+<img align="left" width="210" src="assets/basketball.png" alt="Basketball on an outdoor court">
+
+**Basketball Skills Lab** · *In development*
+
+I bought a silent basketball to practise at home. Then I kept losing track of which app I’d saved that one crossover drill in.
+
+<br clear="left">
+
+Now I can search saved clips by creator, build a workout and time each set. Next, I’m linking videos directly to drills so I can pull up a demonstration during practice.
+
+[Running Coder](https://runningcoder.dev) · [LinkedIn](https://www.linkedin.com/in/klemenmagajne/) · [Instagram](https://www.instagram.com/running.coder/)
